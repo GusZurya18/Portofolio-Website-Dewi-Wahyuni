@@ -1,0 +1,483 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+.header {
+    background-color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.header img {
+    height: 40px;
+}
+.header nav {
+    display: flex;
+    align-items: center;
+}
+.header nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.header .search-bar {
+    display: flex;
+    align-items: center;
+    background-color: #f1f1f1;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+.header .search-bar input {
+    border: none;
+    background: none;
+    outline: none;
+    padding: 5px;
+    font-size: 14px;
+}
+.header .search-bar i {
+    color: #888;
+}
+.header .auth-buttons a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff9800;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+.main-banner {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+.main-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.main-banner .banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    text-align: center;
+}
+.main-banner .banner-text h1 {
+    font-size: 36px;
+    margin: 0;
+}
+.main-banner .banner-text p {
+    font-size: 18px;
+    margin: 10px 0 0;
+}
+.main-banner .banner-info {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: #fff;
+}
+.main-banner .banner-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+.main-banner .banner-info p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+.main-banner .banner-info .rating {
+    margin-top: 5px;
+}
+.main-banner .banner-info .rating i {
+    color: #ff9800;
+}
+.categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+.categories .category {
+    background-color: #ff9800;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    margin: 5px;
+    font-weight: 500;
+}
+.places {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+    transition: transform 0.3s ease;
+}
+.places .place {
+    width: 300px;
+    margin: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.places .place img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.places .place .place-info {
+    padding: 10px;
+    background-color: #fff;
+}
+.places .place .place-info h3 {
+    margin: 0;
+    font-size: 18px;
+}
+.places .place .place-info p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #888;
+}
+.places .place .place-info .rating {
+    margin-top: 5px;
+}
+.places .place .place-info .rating i {
+    color: #ff9800;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #ff9800;
+    padding: 20px 0;
+}
+.features .feature {
+    width: 200px;
+    margin: 10px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+.features .feature h3 {
+    margin: 0;
+    font-size: 18px;
+}
+.features .feature p {
+    margin: 10px 0 0;
+    font-size: 14px;
+    color: #888;
+}
+.testimonials {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+.testimonials .testimonial {
+    width: 300px;
+    margin: 10px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.testimonials .testimonial .user-info {
+    display: flex;
+    align-items: center;
+}
+.testimonials .testimonial .user-info img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.testimonials .testimonial .user-info h4 {
+    margin: 0;
+    font-size: 16px;
+}
+.testimonials .testimonial .user-info p {
+    margin: 0;
+    font-size: 14px;
+    color: #888;
+}
+.testimonials .testimonial .rating {
+    margin-top: 10px;
+}
+.testimonials .testimonial .rating i {
+    color: #ff9800;
+}
+.partners {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+.partners .partner {
+    margin: 10px;
+}
+.partners .partner img {
+    width: 100px;
+    height: auto;
+}
+.footer {
+    background-color: #4caf50;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.footer .footer-section {
+    width: 200px;
+    margin: 10px;
+}
+.footer .footer-section h4 {
+    margin: 0 0 10px;
+    font-size: 18px;
+}
+.footer .footer-section p {
+    margin: 0;
+    font-size: 14px;
+}
+.footer .footer-section input {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+
+
+.footer-container {
+   display: flex;
+   background-color: #ece4d0;
+   color: #000;
+   border-radius: 10px;
+   box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+ }
+ 
+ .footer-left {
+   flex: 1;
+   background-color: #004f7a;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   
+ }
+ 
+ .logo {
+   width: 200px;
+   height: auto;
+ }
+ 
+ .footer-right {
+   flex: 3;
+   padding: 20px;
+   background-color: #3a8ebb;
+ }
+ 
+ .discount-code {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 20px;
+ }
+ 
+ .discount-code h3 {
+   margin-right: 10px;
+   font-size: 1.2em;
+ }
+ 
+ #discount-code-input {
+   padding: 8px;
+   border: 1px solid #ccc;
+   border-radius: 5px;
+   width: 50%;
+ }
+ 
+ .footer-content {
+   display: flex;
+   justify-content: space-between;
+ }
+ 
+ .menu, .contact, .blog {
+   flex: 1;
+   margin-right: 20px;
+ }
+ 
+ .menu h4, .contact h4, .blog h4 {
+   margin-bottom: 10px;
+ }
+ 
+ ul {
+   list-style: none;
+ }
+
+
+ 
+ ul li {
+   text-decoration: none;
+   color: #000;
+   font-size: 0.9em;
+   line-height: 1.5;
+ }
+ 
+ .contact p, .blog p {
+   font-size: 0.9em;
+   line-height: 1.5;
+   margin-bottom: 10px;
+ }
+ 
+ .blog a {
+   text-decoration: none;
+   color: #000;
+   font-weight: bold;
+ }
+
+.menu1 {
+margin-left: 40;
+}
+
+
+.card img {
+width: 100%;
+height: auto;
+transition: transform 0.3s ease;
+}
+
+.card:hover img {
+transform: scale(1.1);
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+.card {
+   grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 480px) {
+.card {
+   grid-template-columns: 1fr;
+}
+}
+
+
+
+/* Reset default styling */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+/* Grid container */
+.bento-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 15px;
+padding: 20px;
+max-width: 1200px;
+margin: auto;
+}
+
+.bento-grid .grid-item :last-child img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+/* Grid item styling */
+.grid-item {
+position: relative;
+overflow: hidden;
+border-radius: 8px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.grid-item img {
+width: 100%;
+height: 100%;
+transition: transform 0.3s ease;
+}
+
+/* Overlay text */
+.overlay {
+position: absolute;
+bottom: 10px;
+left: 10px;
+color: white;
+background-color: rgba(0, 0, 0, 0.6);
+padding: 5px 10px;
+border-radius: 4px;
+font-size: 14px;
+font-weight: bold;
+}
+
+/* Hover animation */
+.grid-item:hover img {
+transform: scale(1.05);
+}
+
+/* Special styling for wide and tall items */
+.wide {
+grid-column: span 2;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+.bento-grid {
+   grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 480px) {
+.bento-grid {
+   grid-template-columns: 1fr;
+}
+}
+
+
+
+.logo-container {
+display: flex;
+align-items: center;
+width: 100%;
+max-width: 1200px;
+padding: 20px;
+flex-direction:row;
+justify-content: space-between;
+margin: auto;
+padding-top:250px;
+padding-bottom:250px;
+}
+
+.logo-container img {
+max-height: 100px;
+max-width: 100px;
+margin: 0 20px;
+display: flex;
+justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+.logo-container {
+   flex-wrap: wrap;
+}
+.logo-container img {
+   margin: 10px;
+}
+}
